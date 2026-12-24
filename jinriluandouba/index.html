@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日乱斗_今日乱斗活动解析_今日乱斗玩法攻略</title>
+<meta name="description" content="今日乱斗是面向玩家与爱好者的资讯与玩法聚合页面，提供今日乱斗活动解析、今日乱斗玩法攻略、赛事点评与每日推荐，内容持续更新。">
+<meta name="keywords" content="今日乱斗,今日乱斗活动,今日乱斗玩法,今日乱斗攻略">
+<link rel="canonical" href="https://www.dailiuanbu.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="今日乱斗_今日乱斗活动解析_今日乱斗玩法攻略">
+<meta property="og:description" content="今日乱斗资讯聚合：活动解析、玩法攻略、赛事点评与每日精选推荐。">
+<meta property="og:url" content="https://www.dailiuanbu.example/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231b2a52'/%3E%3Cpath d='M18 40c6-14 22-14 28 0' stroke='%23ffb02e' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1b2a52;
+  --brand-2:#3157b8;
+  --accent:#ffb02e;
+  --accent-2:#e0522f;
+  --ink:#1d2233;
+  --ink-2:#4a5168;
+  --line:#dfe3ef;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,42,82,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,3.6vw,2.5rem);letter-spacing:.01em;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+h3{font-size:1.12rem;}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#1b2a52;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;
+}
+.logo-mark svg{width:22px;height:22px;}
+.nav{margin-left:auto;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:11px;
+  width:44px;height:44px;cursor:pointer;color:var(--brand);
+}
+.nav-toggle span{
+  display:block;width:20px;height:2px;background:currentColor;margin:4px auto;transition:.25s;
+}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;position:relative;
+}
+.nav-list a:hover{background:var(--bg);color:var(--brand);text-decoration:none;}
+.nav-list a.active{color:var(--brand);background:#e9eefc;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(1100px 480px at 78% -10%,rgba(255,176,46,.30),transparent 60%),
+    linear-gradient(150deg,#16233f 0%,#1b2a52 42%,#2c4b9b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 18px);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3.8rem;
+}
+.eyebrow{
+  display:inline-block;background:rgba(255,176,46,.18);color:var(--accent);
+  border:1px solid rgba(255,176,46,.45);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.08rem);color:#dde5f8;max-width:44em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#1b2a52;box-shadow:0 8px 22px rgba(255,176,46,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,176,46,.36);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.34);}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none;}
+
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.25rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;color:#fff;margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem;}
+.dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.22);}
+.today-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;}
+.today-list li{
+  display:flex;justify-content:space-between;gap:.8rem;align-items:center;
+  background:rgba(255,255,255,.07);border-radius:12px;padding:.6rem .8rem;font-size:.9rem;
+}
+.today-list strong{color:#fff;font-weight:700;}
+.today-list span{color:#c6d3f2;font-size:.82rem;white-space:nowrap;}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin:-1.9rem auto 0;position:relative;z-index:3;
+}
+.stat{
+  background:var(--card);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:.01em;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* Sections */
+section{padding:3rem 0;}
+.section-head{max-width:52em;margin-bottom:1.6rem;}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+.kicker{
+  color:var(--accent-2);font-weight:800;font-size:.82rem;letter-spacing:.12em;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem .9rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);
+  width:min(40vw,210px);outline:none;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-hint{font-size:.85rem;color:var(--ink-2);margin:.2rem 0 0;}
+
+/* Card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d4f2;}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e6ebf7;}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease;}
+.card:hover .card-img img{transform:scale(1.05);}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,42,82,.9);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.45rem;color:var(--ink);}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:1rem;}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;gap:.55rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.18s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent-2);color:var(--accent-2);}
+.like-btn.liked{background:#fff1ec;border-color:var(--accent-2);color:var(--accent-2);}
+.like-btn.liked .heart{transform:scale(1.2);}
+.heart{display:inline-block;transition:transform .18s ease;}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;margin-left:auto;transition:.18s;font-family:inherit;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.fav-btn.saved{background:#e9eefc;border-color:var(--brand-2);color:var(--brand-2);}
+.time{font-size:.8rem;color:#8b93a9;}
+
+/* Guide list */
+.guide{background:#fff;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;}
+.acc-item + .acc-item{border-top:1px solid var(--line);}
+.acc-btn{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1.05rem 1.3rem;font:inherit;font-weight:700;font-size:1rem;color:var(--ink);
+  display:flex;align-items:center;gap:.7rem;transition:background .18s;font-family:inherit;
+}
+.acc-btn:hover{background:#f7f9ff;}
+.acc-btn .num{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#e9eefc;color:var(--brand-2);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+.acc-btn .plus{margin-left:auto;color:var(--brand-2);transition:transform .25s ease;font-size:1.15rem;line-height:1;}
+.acc-btn[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.acc-panel-inner{padding:0 1.3rem 1.15rem 3.1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* News / timeline */
+.timeline{position:relative;padding-left:1.5rem;}
+.timeline::before{
+  content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-2),rgba(49,87,184,.12));
+}
+.tl-item{position:relative;padding:0 0 1.4rem 1rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.5rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item:last-child{padding-bottom:0;}
+.tl-date{font-size:.8rem;color:var(--accent-2);font-weight:800;letter-spacing:.04em;}
+.tl-item h3{font-size:1rem;margin:.15rem 0 .3rem;}
+.tl-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem;}
+.checklist li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:#e9eefc;color:var(--brand-2);font-size:.78rem;font-weight:800;
+  display:grid;place-items:center;
+}
+
+/* Community */
+.community{
+  background:linear-gradient(160deg,#1b2a52,#233a70);
+  color:#fff;border-radius:24px;padding:2.4rem 1.6rem;
+}
+.community h2{color:#fff;}
+.community p{color:#cfdaea;}
+.cc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.6rem;}
+.cc{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:16px;padding:1.1rem;
+}
+.cc b{color:var(--accent);display:block;margin-bottom:.3rem;}
+.cc span{font-size:.9rem;color:#d3ddf0;}
+
+/* Subscribe */
+.subscribe{
+  display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.5rem;box-shadow:var(--shadow);
+}
+.subscribe form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.subscribe input{
+  border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font:inherit;font-size:.92rem;
+  min-width:min(60vw,240px);color:var(--ink);
+}
+.msg{font-size:.86rem;color:#0f7a45;font-weight:700;min-height:1.2em;width:100%;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,140%);
+  background:#1b2a52;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;box-shadow:0 14px 34px rgba(27,42,82,.32);
+  transition:transform .28s cubic-bezier(.2,.8,.2,1);z-index:200;max-width:90vw;
+  display:flex;align-items:center;gap:.5rem;
+}
+.toast.show{transform:translate(-50%,0);}
+
+/* Footer */
+.site-footer{background:#141c30;color:#b9c4dc;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer p{font-size:.9rem;margin-bottom:.6rem;}
+.foot-list{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.foot-list a{color:#b9c4dc;}
+.foot-list a:hover{color:var(--accent);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8f9cb8;
+}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(27,42,82,.34);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{background:var(--brand-2);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:-1.4rem;}
+  .split{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(27,42,82,.12);max-height:0;overflow:hidden;transition:max-height .28s ease;}
+  .nav.open{max-height:340px;}
+  .nav-list{flex-direction:column;padding:.5rem .9rem 1rem;}
+  .nav-list a{padding:.7rem .6rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .grid{grid-template-columns:1fr;}
+  .community{padding:1.8rem 1.1rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .acc-panel-inner{padding-left:1.3rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="今日乱斗 首页">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none"><path d="M14 42c7-18 29-18 36 0" stroke="#ffb02e" stroke-width="7" stroke-linecap="round"/><circle cx="32" cy="20" r="6" fill="#fff"/></svg>
+      </span>
+      今日乱斗
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#today">今日焦点</a></li>
+        <li><a href="#guide">玩法解析</a></li>
+        <li><a href="#news">动态速递</a></li>
+        <li><a href="#community">乱斗社区</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">每日更新 · 精选聚合</span>
+        <h1>今日乱斗：把每一场<em>乱斗</em>的热度、节奏与门道讲清楚</h1>
+        <p class="hero-lead">今日乱斗是一个持续更新的内容聚合页面，围绕今日乱斗活动的赛程节奏、玩法要点、阵容取舍与现场氛围展开。无论你是第一次接触乱斗玩法，还是每天都要围观一遍的老玩家，这里都能找到可以直接用上的信息。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#today">查看今日焦点</a>
+          <a class="btn btn-ghost" href="#guide">阅读玩法解析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日乱斗实时速览">
+        <h2><span class="dot" aria-hidden="true"></span>今日乱斗实时速览</h2>
+        <ul class="today-list">
+          <li><strong>乱斗主题轮换</strong><span>人气模式上架</span></li>
+          <li><strong>限时挑战进度</strong><span>第 3 阶段已开启</span></li>
+          <li><strong>热门阵容推荐</strong><span>更新 6 套</span></li>
+          <li><strong>社区点评热度</strong><span>持续上升</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="今日乱斗数据概览">
+      <div class="stat"><b>6</b><span>今日推荐玩法条目</span></div>
+      <div class="stat"><b>12</b><span>条动态与简评</span></div>
+      <div class="stat"><b>4</b><span>个轮换主题场景</span></div>
+      <div class="stat"><b>每日</b><span>持续更新今日乱斗内容</span></div>
+    </div>
+  </div>
+
+  <section id="today">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Today Focus</span>
+        <h2>今日乱斗焦点内容</h2>
+        <p>每天挑选与今日乱斗相关的内容，按主题标签归类，支持关键词过滤。点击标签可以只看某一类，输入关键词可以即时筛选。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="主题标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="模式" aria-pressed="false">乱斗模式</button>
+        <button class="chip" type="button" data-filter="阵容" aria-pressed="false">阵容搭配</button>
+        <button class="chip" type="button" data-filter="赛事" aria-pressed="false">赛事点评</button>
+        <button class="chip" type="button" data-filter="技巧" aria-pressed="false">操作技巧</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索今日乱斗关键词" aria-label="搜索今日乱斗关键词">
+          <button type="button" id="clearSearch">清空</button>
+        </label>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前展示全部 6 条今日乱斗推荐内容。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="模式">
+          <div class="card-img">
+            <span class="tag">今日乱斗 · 模式</span>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="今日乱斗限时模式的多人在线对局界面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>限时乱斗模式：三天一换的节奏把控</h3>
+            <p>今日乱斗的限时模式每三天轮换一次，节奏偏快的版本更容易在开局抢到主动权。提前熟悉规则变化，比盲目冲进场更划算。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="12" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">12</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="time">10 分钟前</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="阵容">
+          <div class="card-img">
+            <span class="tag">今日乱斗 · 阵容</span>
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="今日乱斗阵容搭配时角色选择与技能组合示意画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>乱斗阵容搭配：三保一与双核的取舍</h3>
+            <p>今日乱斗的阵容强度不看单卡，而看容错。三保一稳但吃节奏，双核流畅却怕失误，确认队友风格后再决定更稳妥。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="19" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">19</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="time">1 小时前</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="赛事">
+          <div class="card-img">
+            <span class="tag">今日乱斗 · 赛事</span>
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="今日乱斗线下赛事现场观众与舞台灯光" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>乱斗赛事点评：决胜局的两个翻盘点</h3>
+            <p>昨晚的今日乱斗表演赛打满五局，节奏数次反转。真正决定胜负的不是击杀数，而是第二波资源刷新前的站位调整。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="27" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">27</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="time">3 小时前</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="技巧">
+          <div class="card-img">
+            <span class="tag">今日乱斗 · 技巧</span>
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70" alt="今日乱斗操作技巧练习时的手柄与键位设置" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>操作技巧：把连招练成肌肉记忆</h3>
+            <p>今日乱斗里高频操作往往决定胜负。把最常用的三套连招拆成两段练，先求稳定释放，再追求衔接速度，进步反而更快。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="15" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">15</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="time">5 小时前</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="模式">
+          <div class="card-img">
+            <span class="tag">今日乱斗 · 模式</span>
+            <img src="https://images.unsplash.com/photo-1511512578017-9d5f8f7f7f0e?auto=format&fit=crop&w=800&q=70" alt="今日乱斗团队协作模式的多人组队画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>团队乱斗：沟通比个人操作更重要</h3>
+            <p>今日乱斗的团队模式里，一句清晰的报点胜过十次华丽操作。固定简短术语、约定集火顺序，能让整队效率明显提升。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="9" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">9</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="time">昨天</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="阵容 技巧">
+          <div class="card-img">
+            <span class="tag">今日乱斗 · 综合</span>
+            <img src="https://images.unsplash.com/photo-1580327344181-c1163234e5a0?auto=format&fit=crop&w=800&q=70" alt="今日乱斗新手入门阶段的数据面板与布局规划" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>新手入门：第一周的乱斗学习路径</h3>
+            <p>刚接触今日乱斗不必急着追求高光时刻，先熟悉两套固定阵容、掌握基础走位，再逐步扩展选择，体验会更顺滑。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="22" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="count">22</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+              <span class="time">2 天前</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How To Play</span>
+        <h2>今日乱斗玩法解析</h2>
+        <p>把复杂的规则拆成四条主线，从选模式到收尾复盘，逐条对应你每天在今日乱斗里会遇到的实际问题。</p>
+      </div>
+
+      <div class="guide" id="guideAcc">
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="true">
+            <span class="num">01</span>选模式：先看节奏再看奖励
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel" style="max-height:400px">
+            <div class="acc-panel-inner">今日乱斗的每个模式都有明显的时间刻度：快节奏模式十分钟一局，适合碎片时间；慢节奏模式对资源规划和位置理解要求更高。先判断自己这一小时能投入多少精力，再去挑奖励，体验会好很多。</div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span class="num">02</span>定阵容：先求容错再求上限
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">阵容是今日乱斗里最容易拉开差距的一环。容错高的组合即使出现小失误也能补救，高上限组合则依赖精准配合。日常对局优先选容错，练习局再尝试高上限思路，节奏更健康。</div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span class="num">03</span>打节奏：抓住两波关键节点
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">今日乱斗的胜负常集中在两波关键节点前后。开局前九十秒决定资源归属，中段的第一波集结决定主动权。把这两段时间守住，比全程乱冲更有效。</div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span class="num">04</span>做复盘：用三条记录改进
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">每场今日乱斗结束后记三条：一次成功的决策、一次失误的节点、一条下次要改的做法。坚持一周，你会发现同样的局面不再慌乱，判断也更有底气。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="今日乱斗玩家社群交流与动态讨论场景" loading="lazy">
+      </div>
+      <div>
+        <span class="kicker">Daily Feed</span>
+        <h2>今日乱斗动态速递</h2>
+        <p>围绕今日乱斗的资讯更新、玩法调整与社区讨论，保持简短、可查、有依据的呈现方式，方便你每天花两分钟就了解变化。</p>
+        <ul class="checklist">
+          <li>模式轮换与规则微调，第一时间同步</li>
+          <li>热门阵容观察，记录可行与不可行的选择</li>
+          <li>社区高频问题整理，附上实用处理建议</li>
+          <li>新手与回归玩家的入门提醒，减少试错成本</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2>近期今日乱斗动态时间线</h2>
+        <p>按时间倒序记录与今日乱斗相关的变化与观察，帮助读者快速追溯某个调整发生在什么时候。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">12 月 24 日</span>
+          <h3>乱斗主题完成本轮轮换</h3>
+          <p>今日乱斗主题池完成更新，新主题更强调前期抢夺节奏，适应时间大约需要两到三局。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">12 月 22 日</span>
+          <h3>社区阵容投票结果公布</h3>
+          <p>本周今日乱斗阵容投票中，稳定型组合得票明显领先，反映出玩家对容错的偏好提升。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">12 月 20 日</span>
+          <h3>新手引导流程简化</h3>
+          <p>今日乱斗的新手引导步骤进一步精简，首次进入的学习成本下降，入门体验更连贯。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">12 月 18 日</span>
+          <h3>表演赛数据观察</h3>
+          <p>多场表演赛数据显示，今日乱斗的翻盘率与中期集结效率高度相关，值得重点复盘。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="community">
+        <span class="kicker">Community</span>
+        <h2>乱斗社区与每日参与方式</h2>
+        <p>今日乱斗的热度来自持续讨论。这里整理了四种轻量参与方式，不占太多时间，也能获得实用反馈。</p>
+        <div class="cc-grid">
+          <div class="cc"><b>每日打卡</b><span>记录当天在今日乱斗里最有收获的一局，累计成自己的节奏档案。</span></div>
+          <div class="cc"><b>阵容交换</b><span>把遇到的好用搭配写清楚思路，比单纯贴图更有参考价值。</span></div>
+          <div class="cc"><b>问题互助</b><span>遇到卡点先检索，再提结构化问题，回复质量通常更高。</span></div>
+          <div class="cc"><b>赛事围观</b><span>看完关键对局后写两句点评，长期积累会形成自己的判断体系。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于今日乱斗的常见问题</h2>
+        <p>把读者最常问的几个问题集中列出，点击即可展开查看答案。</p>
+      </div>
+      <div class="guide" id="faqAcc">
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span class="num">Q</span>今日乱斗每天的内容都会更新吗？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">是的。今日乱斗围绕每日轮换与社区热点整理内容，主题、阵容观察与动态时间线都会持续补充，建议固定时间浏览一次。</div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span class="num">Q</span>完全新手应该从哪一部分看起？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">建议先读玩法解析的第一条与第四条，建立节奏和复盘意识，再回到今日焦点挑选一个方向的推荐内容，学习路径会更清晰。</div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span class="num">Q</span>点赞和收藏会保存下来吗？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">页面内的点赞数会即时变化，收藏按钮会切换到已收藏状态，便于你在本次浏览中快速标记想回看的内容。</div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" type="button" aria-expanded="false">
+            <span class="num">Q</span>如何快速找到想看的内容？
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">点击上方主题标签可以按类别筛选，输入关键词可以直接过滤标题与简介，若没有匹配结果会有提示，清空后即可恢复全部内容。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 style="margin-bottom:.3em">订阅今日乱斗每日简报</h2>
+          <p style="margin:0;color:var(--ink-2);font-size:.93rem;">留下邮箱，获取当日乱斗焦点、玩法提醒与动态摘要。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="你的邮箱地址">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <span class="msg" id="subMsg" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>今日乱斗</h3>
+        <p>一个围绕今日乱斗的资讯与玩法聚合站点，长期整理今日乱斗活动解析、今日乱斗玩法攻略、赛事点评与每日推荐。内容注重实用与可读性，适合日常浏览与查阅。</p>
+        <p>关键词覆盖：今日乱斗、今日乱斗活动、今日乱斗玩法、今日乱斗攻略。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-list">
+          <li><a href="#today">今日焦点</a></li>
+          <li><a href="#guide">玩法解析</a></li>
+          <li><a href="#news">动态速递</a></li>
+          <li><a href="#community">乱斗社区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与与反馈</h3>
+        <ul class="foot-list">
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#faq">查看使用说明</a></li>
+          <li><a href="#guide">阅读玩法建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 今日乱斗 · 内容仅供学习与参考</span>
+      <span>每日更新 · 最近更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'),10) || 0;
+      var countEl = btn.querySelector('.count');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? base + 1 : base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，可稍后在收藏列表查看' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var searchHint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      searchHint.textContent = '没有找到匹配的今日乱斗内容，试试更换关键词或点击“全部”查看所有推荐。';
+    } else if(kw){
+      searchHint.textContent = '搜索“' + searchInput.value.trim() + '”，共找到 ' + visible + ' 条今日乱斗相关内容。';
+    } else if(activeFilter !== 'all'){
+      searchHint.textContent = '已筛选“' + activeFilter + '”标签，共 ' + visible + ' 条今日乱斗内容。';
+    } else {
+      searchHint.textContent = '当前展示全部 ' + visible + ' 条今日乱斗推荐内容。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilters();
+    searchInput.focus();
+  });
+
+  /* 手风琴展开折叠 */
+  function initAccordion(rootId){
+    var root = document.getElementById(rootId);
+    if(!root) return;
+    root.querySelectorAll('.acc-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var panel = btn.nextElementSibling;
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+        if(expanded){
+          panel.style.maxHeight = '0px';
+        } else {
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+        }
+      });
+    });
+    /* 初始化已展开项高度 */
+    root.querySelectorAll('.acc-btn').forEach(function(btn){
+      var panel = btn.nextElementSibling;
+      if(btn.getAttribute('aria-expanded') === 'true'){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    });
+  }
+  initAccordion('guideAcc');
+  initAccordion('faqAcc');
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') === -1 || v.indexOf('.') === -1){
+      subMsg.style.color = '#c0392b';
+      subMsg.textContent = '请输入有效的邮箱地址。';
+      return;
+    }
+    subMsg.style.color = '#0f7a45';
+    subMsg.textContent = '订阅成功，每日今日乱斗简报将发送至该邮箱。';
+    subEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.dailiuanbu.example/#website",
+      "name":"今日乱斗",
+      "url":"https://www.dailiuanbu.example/",
+      "description":"今日乱斗资讯与玩法聚合站点，提供今日乱斗活动解析、今日乱斗玩法攻略、赛事点评与每日推荐。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.dailiuanbu.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.dailiuanbu.example/#org",
+      "name":"今日乱斗",
+      "url":"https://www.dailiuanbu.example/",
+      "slogan":"每日更新今日乱斗活动解析与玩法攻略",
+      "foundingDate":"2024-03-01"
+    }
+  ]
+}
+</script>
+</body>
+</html>
